@@ -1,0 +1,18 @@
+name: rick_morty
+description: Rick and Morty character explorer
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.7.0
+  flutter_bloc: ^8.1.6
+  shared_preferences: ^2.3.3
+  cached_network_image: ^3.4.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
